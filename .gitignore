@@ -1,0 +1,15 @@
+# Never commit microdata
+*.dta
+*.sav
+*.SAV
+*.rds
+*.zip
+/APRENDER/
+/Secundaria/
+/RA/
+/PISA/
+/2025/
+/Derived/
+/PowerBI/
+.Rhistory
+.RData
