@@ -1,13 +1,13 @@
 # G81b - Two phases in mathematics (AxE house style, for the Overleaf document): P90 (top) and P10 (bottom) by wave,
 # Aprender secondary (2016-2024) and primary (2016-2023), in units of the 2016 SD; % Advanced annotated at both ends of
 # the P90 line; secondary panel shaded by phase (1: 2016-2022 the top falls; 2: 2022-2024 the bottom falls).
-# Data: Causal/top_trajectory/TT1_trajectory_by_wave.csv (run TT1 first). Census, DESCRIPTIVE.
+# Data: Analysis/top_trajectory/TT1_trajectory_by_wave.csv (run TT1 first). Census, DESCRIPTIVE.
 # Colours (approved map, tema_AxE.json): P90 #1B4D5C, P10 #BB4A4A; phase shading = heatmap low #F4F9FA.
 # Font Verdana; title #333333 bold; axis/caption #545454; white background. 300 dpi.
 suppressMessages({ library(ggplot2); library(writexl); library(data.table); library(patchwork) })
 root <- Sys.getenv("SYPA_ROOT", getwd())
 source(file.path(root, "Graphs", "student_base.R"))
-R <- fread(file.path(root, "Causal/top_trajectory/TT1_trajectory_by_wave.csv"))[subject == "Math"]
+R <- fread(file.path(root, "Analysis/top_trajectory/TT1_trajectory_by_wave.csv"))[subject == "Math"]
 D <- R[stat %in% c("p90", "p10")][, line := factor(fifelse(stat == "p90", "Top (P90)", "Bottom (P10)"), c("Top (P90)", "Bottom (P10)"))]
 ADV <- R[stat == "pct_advanced", .(level, year, adv = est)]
 COL <- c(`Top (P90)` = "#1B4D5C", `Bottom (P10)` = "#BB4A4A")

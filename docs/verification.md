@@ -1,7 +1,7 @@
 # Verification
 
 ## Checks
-- **Official figures.** The pipeline reproduces all 40 published performance-level shares for primary 2016 to 2023 and all 10 for secondary 2024. The largest gap is 0.12 percentage points. See `results/QA_validation_table.csv`. Rows marked "superseded" compare against June 2025 figures that the Ministry later revised.
+- **Official figures.** The pipeline reproduces all 40 published performance-level shares for primary 2016 to 2023 and all 10 for secondary 2024. The largest gap is 0.12 percentage points. See `Results/QA_validation_table.csv`. Rows marked "superseded" compare against June 2025 figures that the Ministry later revised.
 - **PISA.** Argentina's math means match the OECD's published values in the five cycles used, after rounding.
 - **Internal consistency.** Composition plus returns equals the total change in every decomposition row.
 - **Claim-by-claim audit.** Each number in the draft was traced to a script, an external source, or flagged as untraceable.
